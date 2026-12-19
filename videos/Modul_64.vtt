@@ -1,0 +1,385 @@
+WEBVTT
+
+1
+00:00:00.400 --> 00:00:04.554
+Willkommen zum Zusatzmodul Präsentationen, Werbung und Belege mit KI.
+
+2
+00:00:04.554 --> 00:00:13.464
+Wir bündeln hier vier Themen, die im Büroalltag fast täglich auftauchen und die alle nach demselben Muster laufen: Die KI entwirft, du entscheidest.
+
+3
+00:00:13.464 --> 00:00:21.893
+Erst bauen wir Präsentationen — vom Thema über die Struktur bis zum fertigen Deck in PowerPoint, inklusive Pitch-Decks und Redemanuskripten.
+
+4
+00:00:21.893 --> 00:00:27.251
+Dann generieren wir Musik mit KI, etwa als Hintergrund für Präsentationsvideos und Reels.
+
+5
+00:00:27.251 --> 00:00:36.041
+Der dritte Block dreht sich um Sichtbarkeit: Suchmaschinenoptimierung, das Google Business Profil und die Erstellung von bezahlter Werbung mit KI.
+
+6
+00:00:36.041 --> 00:00:43.567
+Und im vierten Block sortieren wir Belege und bereiten die Buchhaltung vor — bewusst als Assistenz, nicht als Steuerberatung.
+
+7
+00:00:43.567 --> 00:00:53.320
+Als Beispielmaterial dient dabei die eigene Folien-Pipeline dieses Kurses: Du siehst also live Werkzeuge im Einsatz, mit denen dieses Modul selbst entstanden ist.
+
+8
+00:00:54.533 --> 00:00:58.543
+Beginnen wir mit dem häufigsten Bürofall: die Präsentation.
+
+9
+00:00:58.543 --> 00:01:02.009
+Der häufigste Fehler ist, mit der Folie anzufangen.
+
+10
+00:01:02.009 --> 00:01:10.368
+Richtig ist die Reihenfolge umgekehrt: Erst klärst du drei Fragen — was soll das Publikum am Ende wissen, tun oder glauben?
+
+11
+00:01:10.368 --> 00:01:11.592
+Wer sitzt vor mir?
+
+12
+00:01:11.592 --> 00:01:13.155
+Wie viel Zeit habe ich?
+
+13
+00:01:13.155 --> 00:01:21.582
+Diese drei Antworten gibst du der KI und lässt dir die Gliederung schreiben: fünf bis zwölf Folien mit je einer Kernaussage.
+
+14
+00:01:21.582 --> 00:01:35.106
+Dann kommt der Folienentwurf per Auftrag: Thema, Zielgruppe, Folienzahl, Ton — sachlich für den Vorstand, locker fürs Team — und die KI liefert Titel, Bulletpoints und Sprechernotizen für jede Folie.
+
+15
+00:01:35.106 --> 00:01:39.456
+Wichtig ist der dritte Punkt: Die Menschenarbeit bleibt bei dir.
+
+16
+00:01:39.456 --> 00:01:53.863
+Jede Zahl im Deck prüfst du gegen die Quelle, Belege und Diagramme fügst du selbst ein, und du liest das fertige Deck einmal laut vor — was sich beim Vorlesen unlogisch anhört, fällt beim Publikum erst recht auf.
+
+17
+00:01:55.067 --> 00:01:58.947
+Jetzt die Werkzeuge, und es lohnt sich, sie zu unterscheiden.
+
+18
+00:01:58.947 --> 00:02:13.196
+Nummer eins ist der klassische Chat: ChatGPT, Claude oder Gemini schreiben dir Inhalt und Struktur, und du überträgst sie in die Vorlage deines Unternehmens — bei bestehenden Corporate-Design-Vorgaben oft der schnellste Weg.
+
+19
+00:02:13.196 --> 00:02:26.555
+Nummer zwei geht direkter: Mit python-pptx für Python oder passenden Add-Ins erzeugt die KI echte PowerPoint-Dateien, inklusive Layout, Titelfolie und Sprechernotizen — ideal, wenn du Decks regelmäßig brauchst.
+
+20
+00:02:26.555 --> 00:02:41.886
+Nummer drei sind die Design-Tools: Dienste wie Gamma oder Canva bauen aus einem einzigen Text ein komplett gestaltetes Deck mit Bildern und Layout — gut für schnelle, hübsche Ergebnisse, mit Abo-Modell und Cloud-Speicher als Rahmenbedingung.
+
+21
+00:02:41.886 --> 00:02:54.226
+Und nummer vier siehst du gerade: Dieser Kurs selbst entsteht mit einer eigenen Pipeline — eine Textdatei mit Folieninhalten rein, ein PDF mit passenden Bildern raus, vollständig reproduzierbar.
+
+22
+00:02:54.226 --> 00:03:01.097
+Vier Wege, ein Prinzip: Die KI liefert Rohbau und Ausbau, die Struktur und die Verantwortung liegen bei dir.
+
+23
+00:03:02.333 --> 00:03:08.545
+Ein Pitch-Deck ist eine eigene Disziplin, denn hier entscheiden nicht Folien, sondern die Geschichte.
+
+24
+00:03:08.545 --> 00:03:19.740
+Die klassische Zahlenstory läuft in sechs Schritten: Welches Problem hast du, wie löst du es, wie groß ist der Markt, wie verdienst du Geld, wer ist das Team — und was bittest du um?
+
+25
+00:03:19.740 --> 00:03:24.722
+Diese Reihenfolge gibst du der KI als Skelett vor und füllst sie Folie für Folie.
+
+26
+00:03:24.722 --> 00:03:34.378
+Die Zehn-Folien-Regel hilft dabei: Eine Idee je Folie, Zahlen groß und früh, Text klein — wer in der zehnten Minute noch Bulletpoints vorliest, hat verloren.
+
+27
+00:03:34.378 --> 00:03:42.190
+Und jetzt der Teil, den fast niemand macht und der den größten Unterschied bringt: Lass die KI die Investoren-Runde simulieren.
+
+28
+00:03:42.190 --> 00:03:51.846
+Gib ihr dein Deck als Text und den Auftrag, als kritischer Investor die fünf härtesten Fragen zu stellen — zum Wettbewerb, zu den Zahlen, zur Skalierbarkeit.
+
+29
+00:03:51.846 --> 00:03:58.673
+Was du dann nicht beantworten kannst, ist genau der Teil, den du vor dem echten Termin noch nacharbeiten musst.
+
+30
+00:03:59.933 --> 00:04:05.457
+Zu jeder Präsentation gehört das gesprochene Wort, und auch hier hilft die KI in Stufen.
+
+31
+00:04:05.457 --> 00:04:17.758
+Stufe eins sind die Sprechernotizen: Aus dem Folieninhalt schreibt die KI zu jedem Slide zwei bis drei Sätze Stichpunkte — gerade genug, damit du nicht am Bildschirm abliest, aber nichts vergisst.
+
+32
+00:04:17.758 --> 00:04:31.064
+Stufe zwei ist das wörtliche Manuskript für wichtige Auftritte: Die KI formuliert aus, und dabei gibst du die Redezeit vor — bei hundertzwanzig Wörtern pro Minute rechnen rund neunhundert Wörter auf zehn Minuten.
+
+33
+00:04:31.064 --> 00:04:37.780
+Lass dir zusätzlich eine Zeitangabe je Abschnitt mitliefern, dann siehst du beim Üben, wo du zu lang wirst.
+
+34
+00:04:37.780 --> 00:04:48.576
+Stufe drei ist das Feinschleifen, und da machst du die Arbeit: Schachtelsätze kürzen, Fachwörter ersetzen, wo das Publikum sie nicht kennt, Pausen und Betonungen markieren.
+
+35
+00:04:48.576 --> 00:04:57.112
+Und dann der älteste Trick der Redekunst, den keine KI ersetzt: einmal komplett laut sprechen, am besten mit dem Handy als Aufzeichnung.
+
+36
+00:04:57.112 --> 00:04:59.873
+Was beim Zuhören stolpert, überarbeitest du.
+
+37
+00:05:01.133 --> 00:05:04.745
+Ein Bereich, den viele völlig unterschätzen, ist Musik.
+
+38
+00:05:04.745 --> 00:05:11.968
+Dienste wie Suno oder Udio erzeugen aus einem Textauftrag komplette Tracks — mit Gesang oder als Instrumental.
+
+39
+00:05:11.968 --> 00:05:16.434
+Der erste Punkt ist wie immer beim KI-Handwerk: Präzise beschreiben.
+
+40
+00:05:16.434 --> 00:05:26.152
+Nicht Musik für Video, sondern: entspannter Lo-fi-HipHop, ohne Gesang, neunzig BPM, dezente Klaviermelodie, dreißig Sekunden, für einen Kursabspann.
+
+41
+00:05:26.152 --> 00:05:29.567
+Je genauer der Auftrag, desto brauchbarer der Track.
+
+42
+00:05:29.567 --> 00:05:40.927
+Der zweite Punkt ist die Videounterlegung: Instrumentals passen fast überall — unter Reels, unter Kursvideos, als unverbindliche Beschallung, bevor das Publikum Platz nimmt.
+
+43
+00:05:40.927 --> 00:05:54.652
+Punkt drei ist die Struktur: Statt einen perfekten Track zu erwarten, fragst du Intro, Hauptteil und Ausklang separat an und schneidest die besten Takes zusammen — das gleiche Prinzip wie bei Kapiteln im Text.
+
+44
+00:05:54.652 --> 00:05:58.001
+Und Punkt vier ist Pflicht, kein Bonus: die Rechte.
+
+45
+00:05:58.001 --> 00:06:09.952
+Nutzungsbedingungen lesen — kommerzielle Nutzung ist je Abo-Modell unterschiedlich erlaubt, manche Dienste verlangen Namensnennung, und für Werbeanzeigen gelten oft strengere Regeln.
+
+46
+00:06:09.952 --> 00:06:14.023
+Für unseren Kurs sind die Tracks im Haus: genau so entstanden.
+
+47
+00:06:15.267 --> 00:06:19.029
+Der dritte Block betrifft jeden Selbstständigen: gefunden werden.
+
+48
+00:06:19.029 --> 00:06:24.006
+Suchmaschinenoptimierung klingt nach Hexenwerk, ist aber mit KI ein ehrlicher Prozess.
+
+49
+00:06:24.006 --> 00:06:35.813
+Erst die Keywords: Statt zu raten, wonach Kunden suchen, lässt du die KI die Suchfragen deiner Zielgruppe auflisten und nach Suchintention sortieren — will jemand nur informieren, vergleichen oder kaufen?
+
+50
+00:06:35.813 --> 00:06:38.707
+Je Intention schreibt man unterschiedliche Seiten.
+
+51
+00:06:38.707 --> 00:06:53.176
+Dann das Texten, und hier hat die KI einen echten Vorteil: Sie strukturiert je Seite eine Hauptfrage — Titel mit dem Suchwort, die Antwort in den ersten beiden Sätzen, Zwischenüberschriften als Unterfragen, am Ende ein Satz mit Handlungsaufforderung.
+
+52
+00:06:53.176 --> 00:07:00.179
+Genau diese Struktur lesen Suchmaschinen heutzutage am liebsten, weil sie sie selbst als direkte Antwort anzeigen können.
+
+53
+00:07:00.179 --> 00:07:07.877
+Der dritte Punkt sind die Technik-Flicken, die KI zuverlässig prüft: Meta-Beschreibungen, Alt-Texte für Bilder, interne Verlinkungen.
+
+54
+00:07:07.877 --> 00:07:17.427
+Aber ehrlich bleiben: Ladezeiten, Mobile-Ansicht und Indexierung prüfst du mit Tools wie PageSpeed Insights und der Search Console — das macht kein Chatbot für dich.
+
+55
+00:07:18.667 --> 00:07:30.451
+Für lokale Betriebe ist das Google Business Profil die wichtigste Einzelmaßnahme — mehr als jede Website-Anpassung, denn es entscheidet über den Eintrag in Maps und die lokalen Suchergebnisse.
+
+56
+00:07:30.451 --> 00:07:35.729
+Der erste Punkt ist die Vollständigkeit: Öffnungszeiten, Leistungen, Kategorie, Fotos.
+
+57
+00:07:35.729 --> 00:07:41.928
+Lass die KI dein Profil gegen drei örtliche Mitbewerber prüfen: Was bieten die an, das bei dir fehlt?
+
+58
+00:07:41.928 --> 00:07:43.892
+Welche Fotos sind dort zu sehen?
+
+59
+00:07:43.892 --> 00:07:56.105
+Der zweite Punkt sind die Beiträge: Google belohnt aktive Profile, und die KI liefert dir einen Monatsplan — jede Woche ein Beitrag mit Angebot, Neuigkeit oder Tipp, in deinem Ton, mit klarem Aufruf.
+
+60
+00:07:56.105 --> 00:08:00.708
+Der dritte Punkt ist das heikelste und wichtigste: Bewertungen beantworten.
+
+61
+00:08:00.708 --> 00:08:08.748
+Die KI entwirft die Antwort, aber du liest persönlich dagegen — freundlich, konkret, mit Bezug auf das Gesagte, ohne Bausteinsound.
+
+62
+00:08:08.748 --> 00:08:15.254
+Zwei Regeln dabei: Nie über Kunden im Antworttext spekulieren und nie über den Bewertungsverlauf streiten.
+
+63
+00:08:15.254 --> 00:08:23.847
+Ein gutes Antwortmuster auf eine kritische Bewertung ist Gold wert — lass dir drei Varianten dafür schreiben und passe sie an deinen Ton an.
+
+64
+00:08:25.067 --> 00:08:29.457
+Jetzt die bezahlte Werbung, das Feature mit dem direktesten Geldbezug.
+
+65
+00:08:29.457 --> 00:08:35.603
+Der erste Schritt passiert vor der KI: Zielgruppe, Angebot, Alleinstellung und Ziel-URL festlegen.
+
+66
+00:08:35.603 --> 00:08:41.373
+Erst wenn das steht, schreibt die KI Anzeigen — und zwar Varianten statt eines Meisterwerks.
+
+67
+00:08:41.373 --> 00:08:52.914
+Fünf Headlines, fünf Anzeigetexte, vier Bildideen je Kampagne: Nicht weil mehr besser ist, sondern weil du bei Werbung nie weißt, was zieht — der Test entscheidet, nicht der Geschmack.
+
+68
+00:08:52.914 --> 00:09:01.130
+Der dritte Punkt ist die Plattform: Google Ads lebt von Suchbegriffen — hier schreibt die KI Anzeigen exakt um die Suchfrage herum.
+
+69
+00:09:01.130 --> 00:09:07.778
+Meta und Instagram leben von der Bildaufmerksamkeit — hier baut die KI den Einstiegssatz als Stopp-Signal.
+
+70
+00:09:07.778 --> 00:09:13.360
+Und der vierte Punkt sind die Bilder und Videos: KI-Tools liefern Motive und kurze Clips.
+
+71
+00:09:13.360 --> 00:09:23.834
+Aber Vorsicht bei zwei Dingen: deine Markenrichtlinien — Farben, Logo, Ansprache — musst du selbst durchsetzen, und das Produkt selbst zeigst du echt, nicht generiert.
+
+72
+00:09:23.834 --> 00:09:30.357
+Ein KI-Bild eines Produkts, das so nicht existiert, ist schnelles Geld für den Anwalt des Wettbewerbers.
+
+73
+00:09:31.600 --> 00:09:37.837
+Bevor du die erste Anzeige schaltest, die Regeln — denn werbung ist das regelstärkste Feld im ganzen Kurs.
+
+74
+00:09:37.837 --> 00:09:39.484
+Punkt eins: keine Garantien.
+
+75
+00:09:39.484 --> 00:09:51.369
+Rendite, Erfolg, garantiert, versprochen — die KI schreibt diese Wörter gerne ein, weil sie gut klingen, und genau deshalb liest du jede Anzeige dagegen: Was du nicht belegen kannst, schreibst du nicht.
+
+76
+00:09:51.369 --> 00:09:58.252
+Punkt zwei ist die Kennzeichnung: Werbung muss als solche erkennbar sein — als Anzeige, als gesponsert, je Plattform.
+
+77
+00:09:58.252 --> 00:10:10.725
+Und bei KI-generierten Inhalten ziehen die Plattformen die Regeln gerade an: KI-Bilder und KI-Stimmen müssen zunehmend gekennzeichnet werden, manche Plattformen verlangen es für politische Inhalte schon komplett.
+
+78
+00:10:10.725 --> 00:10:20.316
+Punkt drei ist die Grundaufteilung, die dich sicher macht: Die KI entlastet beim Text, beim Variantenbau, beim Formatieren — aber die Verantwortung bleibt bei dir.
+
+79
+00:10:20.316 --> 00:10:28.317
+Das Gesetz gegen den unlauteren Wettbewerb, die Datenschutz-Einwilligung für Zielgruppen und die Plattformregeln liest niemand für dich.
+
+80
+00:10:28.317 --> 00:10:36.260
+Und noch ein Profi-Tipp: Bewahre jede Freigabe und jeden Anzeigentext mit Datum ab — wenn eine Beschwerde kommt, entscheidet der Beleg.
+
+81
+00:10:37.467 --> 00:10:42.570
+Der letzte Block ist der unbeliebteste und der dankbarste: Belege und Buchhaltung.
+
+82
+00:10:42.570 --> 00:10:52.589
+Vorweg die klare Ansage: Was hier kommt, ist Assistenz für die Vorbereitung, keine Steuerberatung — die Beratung macht der Steuerberater, und das bleibt auch so.
+
+83
+00:10:52.589 --> 00:11:03.356
+Der erste Schritt ist das Erfassen: Foto vom Beleg, und die KI liest Betrag, Datum, Händler und Währung aus — strukturiert landet das in einer Tabelle statt in der Schuhbox.
+
+84
+00:11:03.356 --> 00:11:12.504
+Der zweite Schritt ist das Zuordnen: Die KI schlägt Buchungskategorien vor — Reisekosten, Bürobedarf, Bewirtung — und begründet die Zuordnung kurz.
+
+85
+00:11:12.504 --> 00:11:17.296
+Du bestätigst oder korrigierst, und mit jedem Monat wird das Muster stabiler.
+
+86
+00:11:17.296 --> 00:11:26.258
+Der dritte Punkt ist die Arbeitsverteilung: Du lieferst sortiert, kategorisiert, abgelegt — die verbindliche Beurteilung überlässt du dem Profi.
+
+87
+00:11:26.258 --> 00:11:29.432
+Diese Aufteilung spart beiden Seiten Zeit und Geld.
+
+88
+00:11:29.432 --> 00:11:32.606
+Und Punkt vier ist nicht verhandelbar: Datenschutz.
+
+89
+00:11:32.606 --> 00:11:34.846
+Belege enthalten Namen und Adressen.
+
+90
+00:11:34.846 --> 00:11:44.617
+Verarbeitung möglichst lokal, ansonsten nur in Diensten mit klarem Datenschutz — niemals der offene Chat mit einem Belegfoto, auf dem der Kunde zu sehen ist.
+
+91
+00:11:45.867 --> 00:11:50.754
+Jetzt du, und wir machen alles aus diesem Modul einmal in einer halben Stunde durch.
+
+92
+00:11:50.754 --> 00:12:07.277
+Schritt eins: Nimm ein echtes Thema aus deinem Alltag — die Vorstellung deines Angebots, ein Team-Update, ein Kundenvorschlag — und baue ein Fünf-Folien-Deck: Erst die drei Ziel-Fragen beantworten, dann die Gliederung aus der KI, dann Folientexte mit Bulletpoints und Sprechernotizen.
+
+93
+00:12:07.277 --> 00:12:08.673
+Lies es einmal laut vor.
+
+94
+00:12:08.673 --> 00:12:20.541
+Schritt zwei geht in die Tiefe: Generiere einen dreißig-Sekunden-Instrumental-Track als Abspann für dein Deck und schreibe drei Google-Business-Beiträge für den kommenden Monat — Angebot, Neuigkeit, Tipp.
+
+95
+00:12:20.541 --> 00:12:30.199
+Schritt 3 ist der Belege-Block: Fotografiere fünf Belege aus diesem Monat, lass Betrag, Datum und Händler auslesen und in eine Tabelle mit Kategorievorschlag bringen.
+
+96
+00:12:30.199 --> 00:12:43.057
+Wenn du diese drei Schritte einmal durch hast, hast du den Büroalltag-Workflow komplett: Struktur vor Folien, Varianten statt Meisterwerk, Vorbereitung statt Beratung — und die Verantwortung da, wo sie hingehört: bei dir.

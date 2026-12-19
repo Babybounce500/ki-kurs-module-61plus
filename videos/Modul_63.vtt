@@ -1,0 +1,473 @@
+WEBVTT
+
+1
+00:00:00.400 --> 00:00:02.868
+Willkommen zum Zusatzmodul KI im Sport.
+
+2
+00:00:02.868 --> 00:00:12.422
+Noch vor wenigen Jahren war datengetriebenes Training ein Thema der Bundesliga und des Olympiastützpunkts — teure Systeme, eigene Analysen-Abteilungen.
+
+3
+00:00:12.422 --> 00:00:21.660
+Heute trägt jeder Läufer eine Uhr, die Herzfrequenz, Pace und Erholung aufzeichnet, und jede Handballmannschaft filmt ihre Spiele mit dem Telefon.
+
+4
+00:00:21.660 --> 00:00:26.848
+Die Daten sind da, was fehlt, ist die Auswertung — und genau die übernimmt die KI.
+
+5
+00:00:26.848 --> 00:00:45.387
+In dieser Lektion gehen wir drei Felder durch: die Trainingssteuerung, also die Frage, wie viel Belastung richtig ist; die Talentsichtung und die Videoanalyse, also die Frage, wer gefördert werden sollte und was im Spiel passiert; und die Lektionen rund um Ernährung und Verletzungsprävention.
+
+6
+00:00:45.387 --> 00:00:56.840
+Und wir schauen ehrlich auf die Grenzen: Fairness bei der Auswahl, Datenschutz bei Kinderdaten, und die klare Aussage, dass KI den Trainer nicht ersetzt, sondern ihm Werkzeuge gibt.
+
+7
+00:00:58.067 --> 00:01:02.696
+Drei Entwicklungen treffen hier zusammen, und alle drei sind jüngeren Datums.
+
+8
+00:01:02.696 --> 00:01:14.300
+Erstens die Wearables: Die Smartwatch am Handgelenk liefert Puls, Pace und Höhenmeter, der Brustgurt misst präziser, das Smartphone zählt Sprünge und Schritte, und nachts kommt der Schlaf dazu.
+
+9
+00:01:14.300 --> 00:01:21.696
+Das sind Daten, die vor zwanzig Jahren nur Nationalteams hatten — heute hat sie jeder Hobbysportler gratis, im Minutentakt.
+
+10
+00:01:21.696 --> 00:01:24.522
+Zweitens das Video: Filmen ist billig geworden.
+
+11
+00:01:24.522 --> 00:01:31.015
+Jedes Kreisligaspiel passt auf das Telefon, Eltern filmen Jugendturniere, Drohnen filmen Trainingseinheiten.
+
+12
+00:01:31.015 --> 00:01:35.284
+Die Aufnahme war nie das Problem — die Auswertung war der Flaschenhals.
+
+13
+00:01:35.284 --> 00:01:38.651
+Niemand schaut acht Stunden Video für zwei Erkenntnisse.
+
+14
+00:01:38.651 --> 00:01:51.518
+Drittens schließt die KI genau diese Lücke: Muster in jahrelangen Daten — der Puls, der beim dritten Intervall immer einbricht, die Sprunghäufigkeit, die vor jeder Verletzung sank — erkennt die Maschine in Minuten.
+
+15
+00:01:51.518 --> 00:01:58.312
+Der Trainer hätte sie nie gesehen, weil niemand in einem Verein die Zeit hat, drei Saisons Daten durchzublättern.
+
+16
+00:01:58.312 --> 00:02:00.657
+Jetzt hat er eine Maschine, die es tut.
+
+17
+00:02:01.867 --> 00:02:06.737
+Schauen wir in den Werkzeugkasten, denn der Sport hat vier praktische KI-Felder.
+
+18
+00:02:06.737 --> 00:02:15.200
+Das erste ist die Lade-Steuerung: Aus Puls, Dauer und Intensität wird die Trainingsbelastung je Einheit berechnet und über Wochen summiert.
+
+19
+00:02:15.200 --> 00:02:27.316
+So sieht man, ob man in einem sinnvollen Rhythmus trainiert — Reiz, Erholung, Steigerung — oder ob Stagnation droht, weil jede Woche gleich aussieht, oder Übertraining, weil die Belastung nur steigt.
+
+20
+00:02:27.316 --> 00:02:33.953
+Das zweite Feld ist die Videoanalyse: Laufwege, Positionen und Spielzüge aus dem Spielvideo auswerten lassen.
+
+21
+00:02:33.953 --> 00:02:43.147
+Was früher Analysten-Teams vorbehalten war, ist heute auch für Kreisligavereine machbar — die Werkzeuge brauchen nur das Video und ein bisschen Geduld.
+
+22
+00:02:43.147 --> 00:02:52.340
+Das dritte Feld sind die Scouting-Datenbanken: Leistungen, Messdaten und Spielberichte strukturiert vergleichen statt aus einem Turniertag zu urteilen.
+
+23
+00:02:52.340 --> 00:02:57.150
+Talentsichtung mit breiterer Basis, das diskutieren wir gleich kritisch weiter.
+
+24
+00:02:57.150 --> 00:03:09.997
+Und das vierte Feld ist banaler, als man denkt: Chatbots für den Vereinsalltag — Trainingszeiten, Anfahrt, Turniertermine — beantwortet ein Bot aus den Vereinsdaten, und das Vorstandstelefon bleibt endlich kalt.
+
+25
+00:03:11.200 --> 00:03:16.195
+Das Herzstück des Trainings ist die Dosierung, und hier hilft die KI am meisten.
+
+26
+00:03:16.195 --> 00:03:24.000
+Zuerst die Messung: Trainingsbelastung ist im Kern Dauer mal Intensität, und die Intensität wird über Pulszonen vergleichbar.
+
+27
+00:03:24.000 --> 00:03:30.681
+Eine Stunde ruhiger Dauerlauf ist eine andere Belastung als sechs Intervalle — die Zahl macht das sichtbar.
+
+28
+00:03:30.681 --> 00:03:41.046
+Dann die Muster, und das ist der eigentliche KI-Beitrag: Stagnation zeigt sich als identische Woche um Woche — gleiche Belastung, gleiche Leistung, keine Entwicklung.
+
+29
+00:03:41.046 --> 00:03:52.223
+Übertraining zeigt sich früher und subtiler: der Ruhepuls, der über Tage steigt, die Herzfrequenz, die bei gleicher Pace höher reagiert als sonst, der Schlaf, der schlechter wird.
+
+30
+00:03:52.223 --> 00:03:59.091
+Solche Muster erkennt die Maschine im Verlauf von Wochen, der Mensch übersieht sie, weil er mitten drinsteckt.
+
+31
+00:03:59.091 --> 00:04:06.397
+Dazwischen bleibt der bewährte Rhythmus: Reiz, Erholung, Steigerung — mit einer leichteren Woche im Drei-Wochen-Takt.
+
+32
+00:04:06.397 --> 00:04:12.079
+Und die Rollenverteilung bleibt klar: Die KI liest die Daten aus und zeigt dir den Spiegel.
+
+33
+00:04:12.079 --> 00:04:18.760
+Ob du nächste Woche hart machst oder locker, entscheidest du mit Verstand — und im Zweifel mit dem Trainer.
+
+34
+00:04:20.000 --> 00:04:26.742
+Die Talentsichtung ist das Feld mit der größten Wirkung und dem größten Risiko, deshalb zuerst die Chance.
+
+35
+00:04:26.742 --> 00:04:33.293
+Klassische Sichtung läuft über Scout-Augen und Turniertage — wer dort nicht auffällt, wird nie gesehen.
+
+36
+00:04:33.293 --> 00:04:46.840
+Messdaten aus Training und Wettkampf erweitern die Basis: Der Junge aus dem Dorfverein, der in den Messwerten außergewöhnlich ist, aber nie zum Sichtungslehrgang kam, taucht in einer datenbasierten Auswertung auf.
+
+37
+00:04:46.840 --> 00:04:50.211
+Das macht Sichtung gerechter, weil sie breiter sucht.
+
+38
+00:04:50.211 --> 00:04:54.918
+Der zweite Punkt ist die Biologie: Früh spezialisiert ist oft früh fertig.
+
+39
+00:04:54.918 --> 00:05:02.550
+Ein System, das nur auf aktuelle Einzelleistung achtet, bevorzugt die frühen Entwickler — die körperlich früh gereiften.
+
+40
+00:05:02.550 --> 00:05:10.055
+Eine KI-Auswertung kann Wachstumsalter und Reifefaktoren einbeziehen und Spätentwickler nicht automatisch abschreiben.
+
+41
+00:05:10.055 --> 00:05:13.808
+Genau dafür gibt es gute Beispiele aus den Profi-Akademien.
+
+42
+00:05:13.808 --> 00:05:20.105
+Und dann die Grenze, die nicht verhandelbar ist: Die KI sortiert vor, sie erstellt eine Engerliste.
+
+43
+00:05:20.105 --> 00:05:24.175
+Die Auswahl trifft der Trainer — mit Auge, Gespräch und Kontext.
+
+44
+00:05:24.175 --> 00:05:29.327
+Eine Maschine, die über Kinder entscheidet, wäre Ethik- und Rechtsbruch zugleich.
+
+45
+00:05:29.327 --> 00:05:32.380
+Daten machen Sichtung fairer, nicht automatisch.
+
+46
+00:05:33.600 --> 00:05:39.287
+Die Videoanalyse war jahrzehntelang Handarbeit: Wer hat je Szene markiert, gewartet, notiert.
+
+47
+00:05:39.287 --> 00:05:42.223
+KI hat diesen Prozess auf drei Ebenen verändert.
+
+48
+00:05:42.223 --> 00:05:50.295
+Die erste ist das automatische Clippern: Tore, Ballverluste und Standards werden aus dem Video markiert, ohne dass jemand sie sucht.
+
+49
+00:05:50.295 --> 00:05:58.000
+Der Trainer springt nach dem Spiel direkt zu den relevanten Szenen — aus zwei Stunden Video werden zehn entscheidende Minuten.
+
+50
+00:05:58.000 --> 00:06:14.695
+Die zweite Ebene sind die Muster im eigenen Spiel: Angriffe laufen fast nur über links, nach der eigenen Ecke folgt auffällig oft ein Ballverlust, in der letzten Viertelstunde passieren die Fehler — Ermüdung lässt sich im Video lesen, wenn man die Szenen nebeneinanderlegt.
+
+51
+00:06:14.695 --> 00:06:19.832
+Solche Muster aus acht Spieltagen erkennt die Auswertung schneller als jeder Mensch.
+
+52
+00:06:19.832 --> 00:06:30.718
+Die dritte Ebene ist das Gegner-Scouting: Das Video des nächsten Gegners zusammenfassen lassen — Stärken, Schwächen, wie er bei Einwurf spielt, welche Standard-Variante er nimmt.
+
+53
+00:06:30.718 --> 00:06:35.060
+Und ein ehrliches Wort zur Grenze: Videodaten zeigen, was passiert ist.
+
+54
+00:06:35.060 --> 00:06:40.930
+Warum es passiert ist — taktische Absicht, Unkonzentriertheit, Müdigkeit — sagt das Video nicht.
+
+55
+00:06:40.930 --> 00:06:43.560
+Diese Deutung bleibt Handwerk des Trainers.
+
+56
+00:06:44.800 --> 00:06:54.663
+Der größte Sportverband Deutschlands ist nicht der Fußballbund, sondern der Breitensport — Millionen, die laufen, radeln, schwimmen oder ins Gym gehen.
+
+57
+00:06:54.663 --> 00:06:58.255
+Und genau hier ist der niedrigschwelligste KI-Einstieg.
+
+58
+00:06:58.255 --> 00:07:11.710
+Der erste Punkt ist der Plan statt des Bauchgefühls: Aus drei Eingaben — wie viel Zeit, welches Ziel, welche Ausstattung — erstellen Apps und KI-Chatbots einen Wochenplan, und, wichtiger, sie passen ihn an.
+
+59
+00:07:11.710 --> 00:07:12.755
+Krankheitswoche?
+
+60
+00:07:12.755 --> 00:07:14.453
+Der Plan wird entschlackt.
+
+61
+00:07:14.453 --> 00:07:15.237
+Starker Tag?
+
+62
+00:07:15.237 --> 00:07:16.674
+Option auf Steigerung.
+
+63
+00:07:16.674 --> 00:07:24.969
+Das klassische Problem des Selbsttrainiers — zu viel, zu früh, Enttäuschung, Aufhören — wird durch angepasste Pläne entschärft.
+
+64
+00:07:24.969 --> 00:07:32.285
+Der zweite Punkt ist die Sichtbarkeit des Fortschritts: Einzelne Tage fühlen sich schlecht an, Trends beruhigen.
+
+65
+00:07:32.285 --> 00:07:41.364
+Die KI liest aus Wochen von Daten einen Trend aus — Leistung, Gewicht, Erholungsqualität — statt dir den einen schlechten Lauf vorzuhalten.
+
+66
+00:07:41.364 --> 00:07:47.634
+Und der dritte Punkt ist die Motivation mit Maß: Erinnerungen und Streaks helfen, dranzubleiben.
+
+67
+00:07:47.634 --> 00:07:57.366
+Aber Achtung vor der Umkehrung: Wer nur noch den Ring auf der Uhr schließt und dafür die Erholung opfert, verliert das eigentliche Ziel aus dem Auge.
+
+68
+00:07:57.366 --> 00:08:00.240
+Die Uhr dient dem Training, nicht umgekehrt.
+
+69
+00:08:01.467 --> 00:08:10.338
+Ernährung ist im Sport das Feld mit dem meisten Unsinn im Umlauf — und der KI-Einsatz kann ordnen oder verschlimmern, je nachdem, wie du ihn nutzt.
+
+70
+00:08:10.338 --> 00:08:13.054
+Die richtige Reihenfolge: erst die Grundlage.
+
+71
+00:08:13.054 --> 00:08:23.797
+Aus Gewicht, Ziel, Trainingsumfang und Vorlieben erstellt die KI einen plausiblen Rahmen — Kalorienbereich, Verteilung von Eiweiß, Kohlenhydraten und Fett, Rhythmus über den Tag.
+
+72
+00:08:23.797 --> 00:08:29.832
+Das ist keine Präzisionsmedizin, aber es schlägt jede Bauchentscheidung und die meisten Foren-Tipps.
+
+73
+00:08:29.832 --> 00:08:32.789
+Dann das Alltagsprinzip: praktisch statt perfekt.
+
+74
+00:08:32.789 --> 00:08:48.662
+Einkaufslisten aus dem Wochenplan, Rezepte aus dem, was da ist, Schätzungen fürs Restaurant — „was bestelle ich beim Italiener, wenn ich heute Trainingsgruppe hatte?" Solche kleinen Antworten machen den Plan alltagstauglich, und nur alltagstaugliche Pläne halten.
+
+75
+00:08:48.662 --> 00:08:51.015
+Zwei Grenzen müssen klar gesagt werden.
+
+76
+00:08:51.015 --> 00:09:01.879
+Erstens: Bei Untergewicht, Essstörungshistorie oder Krankheit ist die KI die falsche Adresse — dort hilft nur Fachpersonal, und ein Chatbot, der Kalorien zählt, kann aktiv schaden.
+
+77
+00:09:01.879 --> 00:09:07.431
+Zweitens das Supplement-Thema: Frag die KI nach Nahrungsergänzung, empfiehlt sie dir welche.
+
+78
+00:09:07.431 --> 00:09:15.277
+Der erhöhte Bedarf entsteht durchs Training, nicht durchs Pulver — und für den Großteil gilt: Der Teller schlägt das Vorratsregal.
+
+79
+00:09:16.533 --> 00:09:22.164
+Verletzungen sind der teuerste Störfall im Sport — sie kosten Zeit, Form und oft die Motivation.
+
+80
+00:09:22.164 --> 00:09:25.332
+Die gute Nachricht: Die häufigste Ursache ist messbar.
+
+81
+00:09:25.332 --> 00:09:35.186
+Nicht der Sport selbst, sondern der zu schnelle Anstieg — die Wochenbelastung, die um fünfzig Prozent springt, weil der Wettkampf näher rückt oder der Ehrgeiz flattert.
+
+82
+00:09:35.186 --> 00:09:40.406
+Die Belastungskurve aus deinen Daten zeigt solche Sprünge, bevor der Körper sie bestraft.
+
+83
+00:09:40.406 --> 00:09:52.255
+Der zweite Baustein sind die Warnsignale, und sie wirken nur zusammen: Pulsvariabilität aus dem Wearable, Schlafqualität, die eigenen Schmerz- und Belastbarkeitsangaben, Beweglichkeit aus dem Screening.
+
+84
+00:09:52.255 --> 00:09:59.411
+Einzelwerte schwanken — zusammen gelesen werden sie zum Frühwarnsystem, und diese Auswertung ist prädestinierte KI-Arbeit.
+
+85
+00:09:59.411 --> 00:10:09.441
+Der dritte Baustein ist die gestufte Rückkehr nach einer Verletzung — mit Kriterien statt Kalender: Wenn Belastung X ohne Reaktion gehalten wurde, kommt die nächste Stufe.
+
+86
+00:10:09.441 --> 00:10:13.957
+Die KI hilft, die Kriterien aus den Daten zu definieren und zu dokumentieren.
+
+87
+00:10:13.957 --> 00:10:19.588
+Und der Satz, der über allem steht: Akute Schmerzen und Verletzungen gehören in ärztliche Hände.
+
+88
+00:10:19.588 --> 00:10:25.043
+KI-Daten sind Ergänzung für die Prävention, nie Diagnose und nie Ersatz für die Untersuchung.
+
+89
+00:10:26.267 --> 00:10:32.341
+Jetzt die Grenzen, und im Sport sind sie eng, weil hier Minderjährige und Gesundheitsdaten zusammenkommen.
+
+90
+00:10:32.341 --> 00:10:39.505
+Der erste Punkt ist der Datenschutz bei Kindern: Leistungs- und Gesundheitsdaten von Minderjährigen sind besonders geschützt.
+
+91
+00:10:39.505 --> 00:10:49.018
+Wer als Verein Wearables einführt, braucht Einwilligung der Eltern, klare Zwecke und Löschfristen — und die Frage, ob die Erfassung im Einzelfall überhaupt nötig ist.
+
+92
+00:10:49.018 --> 00:10:52.055
+Daten, die nicht erhoben werden, können nicht leaken.
+
+93
+00:10:52.055 --> 00:11:03.689
+Der zweite Punkt ist der Bias in der Talentsichtung: Ein System, das auf den Profilen vergangener Gewinner trainiert, kopiert die Vorlieben der Vergangenheit — den frühen Entwickler, den bekannten Typus.
+
+94
+00:11:03.689 --> 00:11:10.738
+Spätentwickler und untypische Talente werden systematisch unterschätzt, wenn du die Auswertung nicht aktiv dagegen testest.
+
+95
+00:11:10.738 --> 00:11:18.818
+Der dritte Punkt ist die Überwachung im eigenen Lager: Wer dauerhaft gemessen wird — Schlaf, Puls, Position —, verliert Spielraum und Freude.
+
+96
+00:11:18.818 --> 00:11:22.142
+Gerade im Jugendbereich braucht Messen Grenzen und Pausen.
+
+97
+00:11:22.142 --> 00:11:26.497
+Und der vierte Punkt fasst alles zusammen: KI liefert Zahlen, keine Urteile.
+
+98
+00:11:26.497 --> 00:11:30.681
+Die Entscheidungsebene bleibt bei Trainer, Arzt und dem eigenen Verstand.
+
+99
+00:11:30.681 --> 00:11:34.177
+Wer diese Rollen dreht, macht aus einem Werkzeug eine Gefahr.
+
+100
+00:11:35.400 --> 00:11:42.072
+Zum Abschluss das realistische Setup für einen kleinen Verein, denn bei allem Enthusiasmus gilt: Klein anfangen.
+
+101
+00:11:42.072 --> 00:11:44.097
+Das Setup besteht aus drei Teilen.
+
+102
+00:11:44.097 --> 00:11:55.057
+Erstens die Werkzeuge: Eine Vereins-App für Termine und Kommunikation, Wearables im Leistungstraining für die älteren Jahrgänge, Spielvideos freiwillig gefilmt — mehr braucht es nicht.
+
+103
+00:11:55.057 --> 00:12:00.716
+Dazu eine einfache Datenschutz-Vereinbarung mit den Eltern: Was wird erhoben, wofür, wie lange.
+
+104
+00:12:00.716 --> 00:12:12.987
+Zweitens der Ablauf, und der ist bewusst schlank: Daten sammeln im Training, einmal pro Woche eine KI-Auswertung — Belastungscurve der letzten Wochen, auffällige Werte, daraus eine Engerliste fürs Gespräch.
+
+105
+00:12:12.987 --> 00:12:20.850
+Der Trainer sieht drei Minuten Report statt drei Stunden Rohdaten, und das Gespräch mit dem Athleten bleibt das zentrale Instrument.
+
+106
+00:12:20.850 --> 00:12:38.362
+Drittens der Gewinn, und der zeigt sich praktisch: weniger krankheits- und belastungsbedingte Ausfälle, weil Belastungsspitzen früher auffallen, gezieltere Videoarbeit, weil die relevanten Szenen markiert sind, und freie Kapazität beim Vorstand, weil der Chatbot die Standardfragen beantwortet.
+
+107
+00:12:38.362 --> 00:12:45.570
+Erst auswerten, dann ausbauen — der Verein, der zwei Werkzeuge konsequent nutzt, gewinnt mehr als der, der zehn einführt.
+
+108
+00:12:46.800 --> 00:12:54.006
+Jetzt du, und das Schöne ist: Der Übungsauftrag funktioniert auch ohne Verein, nur mit deiner eigenen Trainingsgeschichte.
+
+109
+00:12:54.006 --> 00:12:57.609
+Schritt eins: Beschaffe die Daten deiner letzten vier Wochen.
+
+110
+00:12:57.609 --> 00:13:07.651
+Als Export aus der Uhr oder der Trainings-App, wenn vorhanden — sonst reicht eine einfache Notiz je Einheit: Dauer, wie hart es sich anfühlte, Schlaf in der Nacht danach.
+
+111
+00:13:07.651 --> 00:13:10.604
+Perfekte Daten sind nicht nötig, ehrliche genügen.
+
+112
+00:13:10.604 --> 00:13:18.342
+Schritt zwei: Gib die Daten der KI mit drei klaren Fragen: Gab es Belastungsspitzen — Wochen, die deutlich über dem Schnitt liegen?
+
+113
+00:13:18.342 --> 00:13:21.709
+Sieht meine Woche überall gleich aus — Stagnationsmuster?
+
+114
+00:13:21.709 --> 00:13:25.726
+Und wie entwickelt sich die Erholung — besser, schlechter, konstant?
+
+115
+00:13:25.726 --> 00:13:33.345
+Wichtig ist die klare Frage je Woche, denn eine allgemeine Anfrage wie „analysiere mein Training" liefert Text, keine Erkenntnis.
+
+116
+00:13:33.345 --> 00:13:37.303
+Schritt drei: Plane die nächsten zwei Wochen aus den Erkenntnissen.
+
+117
+00:13:37.303 --> 00:13:49.412
+Eine Woche mit geplanter Steigerung, eine leichtere Woche, und ein konkretes Warnsignal, das dich zum Lockerern bringt — zum Beispiel Ruhepuls fünf Schläge über dem Mittelwert an zwei Tagen hintereinander.
+
+118
+00:13:49.412 --> 00:13:58.390
+Wenn du diesen Zyklus einmal durchlaufen hast, hast du verstanden, wie datengestütztes Training funktioniert: messen, auswerten, anpassen — wiederholen.

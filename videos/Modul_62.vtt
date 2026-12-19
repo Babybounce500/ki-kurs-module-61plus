@@ -1,0 +1,437 @@
+WEBVTT
+
+1
+00:00:00.400 --> 00:00:03.097
+Willkommen zum Zusatzmodul KI im Einzelhandel.
+
+2
+00:00:03.097 --> 00:00:13.708
+Der Handel ist der natürliche Pionier der KI, und das hat handfeste Gründe: Die Margen sind dünn, oft wenige Prozent, jede Verbesserung bei Preis und Lager geht direkt in die Marge.
+
+3
+00:00:13.708 --> 00:00:20.040
+Die Datenmengen sind riesig — jeder Kassengang ist eine Zeile Daten, jeder Kunde mit Treuekarte ein Verlauf.
+
+4
+00:00:20.040 --> 00:00:23.733
+Und die Preise bewegen sich ständig, bei Frische sogar täglich.
+
+5
+00:00:23.733 --> 00:00:27.134
+Genau in dieser Umgebung zahlt sich KI am schnellsten aus.
+
+6
+00:00:27.134 --> 00:00:46.363
+In dieser Lektion gehen wir die ganze Wertschöpfung durch: Lagerbestände prognostizieren, Preise dynamisch setzen, Kundenverhalten verstehen, Werbung generieren und anpassen, Verfallsdaten in Angebotslogik verwandeln — und als Ausblick die Rohstoffmärkte, auf denen die Lebensmittelpreise der nächsten Wochen entschieden werden.
+
+7
+00:00:46.363 --> 00:00:52.050
+Und immer mit der Frage: Was davon kann ein kleinerer Betrieb mit vertretbarem Aufwand nachbauen?
+
+8
+00:00:53.267 --> 00:00:59.717
+Drei Gründe machen den Handel zum Pionier, und alle drei sind ökonomisch, nicht technologisch.
+
+9
+00:00:59.717 --> 00:01:00.953
+Erstens die Marge.
+
+10
+00:01:00.953 --> 00:01:06.374
+Im Lebensmitteleinzelhandel arbeiten viele mit ein bis drei Prozent Nettomarge.
+
+11
+00:01:06.374 --> 00:01:17.285
+Wer mit besserer Bestandsplanung nur ein Prozent weniger Abverluste und Leerregale erreicht, verändert sein Ergebnis stärker als mit jeder neuen Werbekampagne.
+
+12
+00:01:17.285 --> 00:01:22.226
+KI wirkt hier nicht auf einen Netto-Posten, sondern direkt auf den Kern.
+
+13
+00:01:22.226 --> 00:01:25.108
+Zweitens die Daten: Sie liegen längst vor.
+
+14
+00:01:25.108 --> 00:01:33.343
+Jeder Kassengang landet im Kassensystem, Treuekarten verbinden Einkäufe zu Verläufen, Lieferanten liefern Bestelllisten.
+
+15
+00:01:33.343 --> 00:01:42.882
+Das ist fertig vorhandenes Trainingsmaterial — der teuerste Teil des Maschinellen Lernens, die Datenerfassung, ist im Handel schon bezahlt.
+
+16
+00:01:42.882 --> 00:01:44.392
+Drittens der Rhythmus.
+
+17
+00:01:44.392 --> 00:01:57.911
+KI lohnt sich bei wiederkehrenden, regelhaften Entscheidungen, und genau das ist der Handelsalltag: Was bestellen, was discounten, was bewerben — täglich, mit klaren Regeln und sofortigem Feedback.
+
+18
+00:01:57.911 --> 00:01:59.969
+Maschinen lernen aus Feedback.
+
+19
+00:01:59.969 --> 00:02:04.087
+Ein Tagebau hätte keins; deine Kasse liefert es jeden Abend.
+
+20
+00:02:05.333 --> 00:02:10.401
+Schauen wir in die Werkzeugwand, denn der Handel hat vier große KI-Felder.
+
+21
+00:02:10.401 --> 00:02:24.164
+Das erste ist die Nachfrageprognose: Aus historischen Verkäufen, Kalender — Feiertage, Ferien, Markttag —, Wetterdaten und lokalen Ereignissen wird die erwartete Menge je Artikel und Filiale berechnet.
+
+22
+00:02:24.164 --> 00:02:26.835
+Das ist die Basis von allem, was folgt.
+
+23
+00:02:26.835 --> 00:02:38.270
+Das zweite ist dynamisches Pricing: Preise und Rabatte folgen Nachfrage, Konkurrenzpreisen und Haltbarkeit — aber unter festen Regeln, nicht als Freiflug der Maschine.
+
+24
+00:02:38.270 --> 00:02:40.051
+Dazu kommen wir im Detail.
+
+25
+00:02:40.051 --> 00:02:54.088
+Das dritte Feld ist die Kundenanalyse: Aus Treuekarten und Kassendaten entstehen Segmente, typische Warenkörbe und Next-Best-Offer-Vorschläge — der Kunde bekommt den Vorschlag, der zu seinem Verlauf passt.
+
+26
+00:02:54.088 --> 00:03:06.482
+Und das vierte Feld ist die Werbegenerierung: Anzeigen, Flyer, Social-Media-Posts entstehen per KI im Ton der Branche, in mehreren Varianten, und der Test entscheidet, welche läuft.
+
+27
+00:03:06.482 --> 00:03:11.823
+Vier Felder, ein gemeinsamer Rohstoff: die Kassendaten deiner eigenen Filiale.
+
+28
+00:03:13.067 --> 00:03:23.032
+Dynamische Preise sind der heißeste und der am meisten missverstandene Anwendungsfall — deshalb vorab die wichtigste Regel: Die Spielregeln kommen vor die Maschine.
+
+29
+00:03:23.032 --> 00:03:37.433
+Bevor irgendein Algorithmus einen Preis setzt, stehen fest: Mindestmarge je Kategorie, Höchstrabatt, geschützte Artikel, die nie rabattiert werden — Grundnahrungsmittel etwa —, und eine Frequenzgrenze, wie oft ein Preis sich ändern darf.
+
+30
+00:03:37.433 --> 00:03:43.692
+Ohne diesen Rahmen wird dynamisches Pricing zur Preisfehlleitung und schlimmstenfalls zum Imageproblem.
+
+31
+00:03:43.692 --> 00:03:55.176
+Dann die Faktoren: Nachfrage aus der Prognose, Konkurrenzpreise soweit sichtbar, Wetter — bei Grillwetter verdoppelt sich der Fleischabverkauf —, Wochentag und für Frische die Restlaufzeit.
+
+32
+00:03:55.176 --> 00:03:58.397
+Daraus macht die KI einen Preisvorschlag, nicht mehr.
+
+33
+00:03:58.397 --> 00:04:02.225
+Und hier trennt sich Profi von Spielerei: Der Mensch gibt frei.
+
+34
+00:04:02.225 --> 00:04:10.975
+Anomale Vorschläge — ein Milchpreis unter Einkaufspreis, eine Zehnprozent-Schwankung an einem Dienstag — landen im Audit-Log und werden geprüft.
+
+35
+00:04:10.975 --> 00:04:13.588
+Die KI setzt nichts durch, sie schlägt vor.
+
+36
+00:04:13.588 --> 00:04:15.897
+Die Verantwortung bleibt beim Händler.
+
+37
+00:04:17.133 --> 00:04:20.710
+Das Lager ist der Ort, an dem Prognosen zu Geld werden.
+
+38
+00:04:20.710 --> 00:04:29.814
+Klassisch funktioniert Bestellung mit Faustregeln: immer zwei Paletten, freitags die doppelte Menge, und beim Bauchgefühl des Filialleiters.
+
+39
+00:04:29.814 --> 00:04:37.617
+KI ersetzt das durch eine Menge je Artikel und Tag — aus der eigenen Verkaufshistorie, den Kalenderdaten und dem Wetter.
+
+40
+00:04:37.617 --> 00:04:47.306
+Der erste Gewinn sind gesenkte Abverluste, und der ist bei Frische brutal direkt: Ein Kilo weggeworfener Salat ist ein Kilo Wareneinsatz ohne Umsatz.
+
+41
+00:04:47.306 --> 00:04:54.199
+Wer seine Frischebestellung um zehn Prozent genauer trifft, hat die zehn Prozent Marge geschenkt bekommen.
+
+42
+00:04:54.199 --> 00:05:05.319
+Der zweite Gewinn ist das keine-Leerregal-Prinzip: Ein fehlender Bestseller ärgert nicht nur den Kunden, er verschiebt den Einkauf zur Konkurrenz — und der Kunde merkt es.
+
+43
+00:05:05.319 --> 00:05:15.854
+Der dritte Schritt ist die Automatisierung: Unterschreitet der Bestand einen Meldestand, erzeugt das System einen Bestellvorschlag, der nur noch freigegeben wird.
+
+44
+00:05:15.854 --> 00:05:22.486
+Abwägen musst du selbst: mehr Bestellhäufigkeit heißt weniger Lagerkapital, aber mehr Logistikaufwand.
+
+45
+00:05:22.486 --> 00:05:26.973
+Bei Frische bleibt der stärkste Hebel — dort lohnt Feintuning zuerst.
+
+46
+00:05:28.200 --> 00:05:32.080
+Die Kassendaten sind eine Schatzkarte, und so liest man sie.
+
+47
+00:05:32.080 --> 00:05:42.749
+Erst die Segmente: Treuekarten verbinden Einkäufe zu Verläufen, und daraus entstehen Gruppen — die Wochenendgroßeinkäufer, die Frische-Kleinkäufer, die Aktionsjäger.
+
+48
+00:05:42.749 --> 00:05:49.086
+Wichtig ist, dass Segmente aus Verhalten entstehen, nicht aus Vermutungen über Alter oder Wohnort.
+
+49
+00:05:49.086 --> 00:05:52.513
+Dann die Warenkorb-Muster: Was wird zusammen gekauft?
+
+50
+00:05:52.513 --> 00:06:03.636
+Die eigenen Daten beantworten das besser als jede Intuition — das klassische Bier-und-Windeln-Phänomen steckt in fast jedem Sortiment, oft an Stellen, an die niemand denkt.
+
+51
+00:06:03.636 --> 00:06:06.869
+Diese Pairs steuern Regalplatz und Aktionsplanung.
+
+52
+00:06:06.869 --> 00:06:17.409
+Der dritte Schritt ist der Next Best Offer: Der Kunde mit dem regelmäßigen Kaffeekauf bekommt den passenden Vorschlag, per Mail, auf dem Kassenbon oder in der App.
+
+53
+00:06:17.409 --> 00:06:22.129
+Der passende Vorschlag hebt den Korbwert, der unpassende löscht die Mail.
+
+54
+00:06:22.129 --> 00:06:24.975
+Und die Grenze, die immer gilt: Datenschutz.
+
+55
+00:06:24.975 --> 00:06:35.450
+Einwilligung einholen, Zwecke begrenzen, Auskunftsrecht ernst nehmen — und für die meisten Analysen reicht die anonymisierte Auswertung ohne Personenbezug völlig.
+
+56
+00:06:36.667 --> 00:06:44.426
+Werbung war früher der teuerste Teil des Handels-Marketings — heute ist sie der schnellste, wenn du die KI richtig fütterst.
+
+57
+00:06:44.426 --> 00:06:58.442
+Der erste Hebel ist der Ton je Kanal: Derselbe Aktionsinhalt — sechs Euro für Erdbeeren diese Woche — wird einmal als Flyer-Kopfzeile geschrieben, einmal als Social-Media-Post mit Emojis, einmal als trockener Kassenbon-Satz.
+
+58
+00:06:58.442 --> 00:07:02.071
+Die KI liefert alle drei Varianten in Sekunden, du wählst.
+
+59
+00:07:02.071 --> 00:07:10.831
+Der zweite Hebel ist das Testen: Erzeuge von jedem Motiv zwei bis drei Varianten, lass sie parallel laufen, und mustere die schlechtere aus.
+
+60
+00:07:10.831 --> 00:07:15.274
+A-B-Testing war früher Agentur-Budget — heute ist es ein Prompt-Befehl.
+
+61
+00:07:15.274 --> 00:07:27.162
+Der dritte Hebel ist die lokale Schärfung, und die unterscheidet dich von der Kette: Filialname, Straßenfest im Viertel, der Sturm letzte Woche, das Sortiment, das es wirklich im Regal gibt.
+
+62
+00:07:27.162 --> 00:07:30.792
+Generische KI-Werbung fällt durch, weil jeder sie erkennt.
+
+63
+00:07:30.792 --> 00:07:39.427
+Was funktioniert, ist die KI-Werbung mit echtem Lokalkolorit — und dafür liefern deine eigenen Daten und dein lokales Wissen das Material.
+
+64
+00:07:40.667 --> 00:07:48.643
+Das Verfallsdatum ist die brutalste Koststelle im Lebensmittelhandel — und der Anwendungsfall, in dem KI-Logik am leichtesten nachbaubar ist.
+
+65
+00:07:48.643 --> 00:07:55.771
+Der Trigger ist die Restlaufzeit: Je näher das Mindesthaltbarkeitsdatum rückt, desto höher der automatische Rabatt, in Stufen.
+
+66
+00:07:55.771 --> 00:08:01.032
+Zum Beispiel minus dreißig Prozent bei zwei Tagen Restlaufzeit, minus fünfzig am letzten Tag.
+
+67
+00:08:01.032 --> 00:08:07.085
+Entscheidend sind die Stufen — ein sturzartiger Rabatt wirkt wie Panik, gestufte Rabatte wirken wie System.
+
+68
+00:08:07.085 --> 00:08:15.401
+Die Kunden lernen das Muster und kommen gezielt zum Frische-Regal, und genau das ist der Effekt: Die Ware wird gekauft, bevor sie weggeworfen wird.
+
+69
+00:08:15.401 --> 00:08:23.887
+Damit das funktioniert, braucht es Sichtbarkeit — digitale Preisschilder, wenn vorhanden, sonst die App oder ein gut gepflegtes Frische-Angebot-Regal.
+
+70
+00:08:23.887 --> 00:08:25.810
+Ein versteckter Rabatt ist keiner.
+
+71
+00:08:25.810 --> 00:08:31.354
+Und der rechtliche Rahmen gehört dazu: Das Mindesthaltbarkeitsdatum ist nicht das Verbrauchsdatum.
+
+72
+00:08:31.354 --> 00:08:39.048
+Bei Fleisch und Fisch gelten strengere Regeln, und was bedenklich ist, wird aussortiert — rabattiert wird nur, was verkehrsfähig bleibt.
+
+73
+00:08:39.048 --> 00:08:43.517
+Geprüft und sauber dokumentiert, sonst wird aus dem Cleveren ein teures Risiko.
+
+74
+00:08:44.733 --> 00:08:50.159
+Jetzt denken wir die beiden Uhren zusammen, denn das ist der Kern des modernen Handels.
+
+75
+00:08:50.159 --> 00:09:00.262
+Jede frische Ware hat zwei Uhren: die Nachfrage-Uhr — wie entwickelt sich der Abverkauf gegen die Prognose? — und die Verfalls-Uhr — wie viel Restlaufzeit bleibt?
+
+76
+00:09:00.262 --> 00:09:02.258
+Vier Felder ergeben sich daraus.
+
+77
+00:09:02.258 --> 00:09:06.124
+Hohe Nachfrage und viel Restlaufzeit: Normalpreis, nichts tun.
+
+78
+00:09:06.124 --> 00:09:15.790
+Hohe Nachfrage und wenig Restlaufzeit: Mengen sind knapp — dann lieber kein Rabatt, sondern Bestandskonzentration auf die Filiale mit dem besten Abverkauf.
+
+79
+00:09:15.790 --> 00:09:22.027
+Geringe Nachfrage und viel Restlaufzeit: Platzierung prüfen — falsches Regal, fehlende Sichtbarkeit.
+
+80
+00:09:22.027 --> 00:09:28.637
+Und der eigentliche KI-Fall: geringe Nachfrage bei kurzer Restlaufzeit — Aktionspreis heute, nicht morgen.
+
+81
+00:09:28.637 --> 00:09:37.555
+Dazu die Mengen-Deckelung: Rabattierte Artikel begrenzen, etwa drei pro Kunde, sonst kommen Aufkäufer und die Aktion erfüllt ihren Zweck nicht.
+
+82
+00:09:37.555 --> 00:09:41.796
+Und dann das Wichtigste, was die KI ausmacht: die Feedback-Schleife.
+
+83
+00:09:41.796 --> 00:09:47.284
+Nach jeder Aktion die Abverkaufsdaten auswerten und die Stufen und Schwellen nachziehen.
+
+84
+00:09:47.284 --> 00:09:53.333
+Die Maschine lernt nicht von allein — sie lernt aus den Daten, die du ihr nach jeder Woche gibst.
+
+85
+00:09:54.600 --> 00:10:01.695
+Ein Ausblick, der viele überrascht: Deine Regalpreise werden nicht im Laden entschieden, sondern an den Rohstoffbörsen.
+
+86
+00:10:01.695 --> 00:10:10.937
+Weizen, Milchpulver, Kaffee, Kakao, Zucker — das sind gehandelte Waren, und ihre Kurse bestimmen mit Verzögerung von Wochen und Monaten die Einkaufskosten.
+
+87
+00:10:10.937 --> 00:10:23.935
+Große Handelsketten sichern diese Preise mit Termingeschäften ab, dem sogenannten Hedging: Sie kaufen heute das Recht auf zukünftige Lieferungen zu festen Preisen und stabilisieren damit ihre Regalpreise über Quartale.
+
+88
+00:10:23.935 --> 00:10:25.843
+KI spielt dabei auf zwei Ebenen.
+
+89
+00:10:25.843 --> 00:10:39.735
+Erstens die Analyse: Wettermodelle, Ernteprognosen und Nachrichten bewegen die Kurse — KI-Dienste fassen das zusammen und übersetzen es in eine einfache Frage: Werden die Einkaufskosten für Kaffee in drei Monaten steigen oder fallen?
+
+90
+00:10:39.735 --> 00:10:46.174
+Zweitens die Szenarioplanung: Was passiert mit unserem Sortiment, wenn Kakao um dreißig Prozent teurer wird?
+
+91
+00:10:46.174 --> 00:10:53.329
+Und jetzt die klare Grenze: Das hier ist kein Anlagetipp und keine Aufforderung, selbst mit Termingeschäften zu handeln.
+
+92
+00:10:53.329 --> 00:11:01.140
+Für den Einzelhändler lautet die Lektion: Einkaufskosten früher antizipieren, Sortiment und Preise vorbereiten — nicht spekulieren.
+
+93
+00:11:02.400 --> 00:11:07.517
+Der Laden von morgen ist keine Zukunftsvision — die Bausteine stehen längst im Regal.
+
+94
+00:11:07.517 --> 00:11:17.993
+Erst die Selbstkasse mit Bilderkennung: Die Kamera erkennt Artikel ohne Barcode — das loses Obst, die Backware — und prüft, ob gescanntes und gelegtes Produkt übereinstimmen.
+
+95
+00:11:17.993 --> 00:11:26.903
+Fehlbuchungen sinken, ohne dass eine Kassenkontrolle nötig ist, und genau das ist der elegante Teil: Kontrolle durch Technik statt durch Misstrauen.
+
+96
+00:11:26.903 --> 00:11:35.813
+Dann das Regal: Kameras oder fahrende Regal-Roboter melden leere Fächer, falsche Platzierung und Preis-Schilder-Fehler an die App des Filialleiters.
+
+97
+00:11:35.813 --> 00:11:42.315
+Das persönliche Nachlaufen durch die Gänge entfällt, die Nachbestellung wird aus dem Meldesystem getriggert.
+
+98
+00:11:42.315 --> 00:11:58.450
+Und der Kundenkontakt: Ein Chatbot mit den Filialdaten beantwortet Verfügbarkeitsfragen — „Haben Sie heute frische Hefe?" —, Öffnungszeiten und Produktfragen, rund um die Uhr, und entlastet das Personal für das, was Maschinen nicht können: Beratung und Freundlichkeit.
+
+99
+00:11:58.450 --> 00:12:04.410
+Das Zusammenspiel macht den Unterschied — die KI übernimmt die Routine, der Mensch bleibt sichtbar.
+
+100
+00:12:05.667 --> 00:12:09.495
+Jetzt du, und zwar mit einem echten Artikel statt mit Theorie.
+
+101
+00:12:09.495 --> 00:12:24.748
+Schritt eins: Nimm einen Artikel mit Verfallsdatum aus deinem Sortiment — Brot, Milch, Salat, was bei dir weggeworfen wird — und hol die Zahlen der letzten Wochen: täglicher Abverkauf, Ausschussmenge, aktueller Rabatt, Einkaufs- und Verkaufspreis.
+
+102
+00:12:24.748 --> 00:12:27.156
+Ohne diese Zahlen bleibt alles Theorie.
+
+103
+00:12:27.156 --> 00:12:37.592
+Schritt zwei: Bau die Zwei-Uhren-Logik in einer einfachen Tabelle nach, mit der KI als Helferin: je Tag die Nachfrage — steigend, stabil, fallend — und die Restlaufzeit.
+
+104
+00:12:37.592 --> 00:12:44.200
+Daraus leitest du Rabattstufen ab, zum Beispiel minus dreißig bei zwei Tagen, minus fünfzig am letzten Tag.
+
+105
+00:12:44.200 --> 00:12:47.966
+Schritt drei: Simuliere zwei Wochen mit deinen echten Zahlen.
+
+106
+00:12:47.966 --> 00:12:54.142
+Lass die KI rechnen: Was wäre der Ausschuss gewesen, was die Marge, wenn die Stufen gegolten hätten?
+
+107
+00:12:54.142 --> 00:12:56.118
+Vergleiche mit dem Ist-Ergebnis.
+
+108
+00:12:56.118 --> 00:13:05.689
+Wenn die Differenz einen messbaren Betrag zeigt, plane einen Pilotbetrieb mit einem Artikel und einer Filiale — klein anfangen, nachmessen, dann skalieren.
+
+109
+00:13:05.689 --> 00:13:08.777
+Genau so entsteht aus KI-Theorie ein Marge-Effekt.
