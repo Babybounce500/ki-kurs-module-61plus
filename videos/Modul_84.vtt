@@ -1,0 +1,325 @@
+WEBVTT
+
+1
+00:00:00.400 --> 00:00:03.629
+Willkommen zum Zusatzmodul Games mit KI bauen.
+
+2
+00:00:03.629 --> 00:00:17.176
+Hier geht es um den Weg von der Idee zum spielbaren Spiel im Browser: 2D-Klassiker nachbauen. Hyper-Casual-Mechaniken bauen. 3D-Welten mit Open-World-Gefühl. alles mobil. offline und mit Tests.
+
+3
+00:00:17.176 --> 00:00:25.810
+Das Herzstück ist die Bauvertrag-Methode aus der eigenen Spielesammlung — sie macht aus einem Ordner eine ganze Spielreihe.
+
+4
+00:00:27.067 --> 00:00:27.804
+Warum Games?
+
+5
+00:00:27.804 --> 00:00:29.831
+Weil sie das beste KI-Labor sind.
+
+6
+00:00:29.831 --> 00:00:37.880
+Die Regeln sind eindeutig. der Test ist dein eigenes Daumengefühl. und ein Fehler springt dich sofort an. statt sich zu verstecken.
+
+7
+00:00:37.880 --> 00:00:44.576
+Der eigene Spiel-Park mit Dutzenden Spielen beweist. wie diese Methode Skalierender wirkt als jedes Tutorial.
+
+8
+00:00:44.576 --> 00:00:47.587
+Genau diesen Weg gehen wir Folie für Folie durch.
+
+9
+00:00:48.800 --> 00:00:51.488
+Der Bauvertrag ist der wichtigste Trick.
+
+10
+00:00:51.488 --> 00:01:00.492
+Jedes Spiel startet mit demselben Skelett: index.html. style.css. die PWA-Dateien. und einer config.js. in der alle Stellwerte liegen.
+
+11
+00:01:00.492 --> 00:01:03.919
+Der Baukasten im src-kit-Ordner wird nie angefasst.
+
+12
+00:01:03.919 --> 00:01:15.140
+Die KI baut so im Gerüst statt frei zu improvisieren — Code bleibt vergleichbar. Fehler finden sich schneller. und ein neues Spiel beginnt mit Kopieren statt bei null.
+
+13
+00:01:16.400 --> 00:01:21.748
+Bei den 2D-Klassikern heißt Replica: Mechanik lernen. nicht Skin klauen.
+
+14
+00:01:21.748 --> 00:01:28.136
+Pong. Frogger. Donkey Kong. Vier gewinnt — alles Schulbeispiele mit kleinem Regelwerk.
+
+15
+00:01:28.136 --> 00:01:34.005
+Der Game-Loop ist immer derselbe: Zustand aktualisieren. zeichnen. wiederholen.
+
+16
+00:01:34.005 --> 00:01:38.313
+Dazu Kollisionen. Score und Highscore im lokalen Speicher.
+
+17
+00:01:38.313 --> 00:01:42.250
+Erst wenn die Mechanik rund läuft. kommt Feinschliff.
+
+18
+00:01:43.467 --> 00:01:50.843
+Hyper-Casual ist die Königsdisziplin für Handy-Browser: ein Daumen. eine Aktion. sofort verstanden.
+
+19
+00:01:50.843 --> 00:01:59.113
+Helix Jump wischt einen Turm zur Lücke. Suika verschmilzt gleiche Kugeln. Knife Hit trifft im richtigen Moment.
+
+20
+00:01:59.113 --> 00:02:04.105
+Die KI bekommt diese Mechanik als Regelwerk. nicht als Design-Doku.
+
+21
+00:02:04.105 --> 00:02:12.227
+Und die Steuerung kommt zuerst: mindestens 44 Pixel Touch-Ziel und relatives Ziehen statt absoluter Position.
+
+22
+00:02:13.467 --> 00:02:14.303
+Zur Physik.
+
+23
+00:02:14.303 --> 00:02:21.521
+Für Merge- und Fall-Spiele lohnt sich eine Engine wie Matter.js. lokal geladen. nicht vom Netz.
+
+24
+00:02:21.521 --> 00:02:25.549
+Für Pong reicht eigene Mathematik mit Kugel und Wand.
+
+25
+00:02:25.549 --> 00:02:33.148
+Physik ist nie deterministisch. deshalb testet man Verhalten mit Toleranz. nicht mit exakten Werten.
+
+26
+00:02:33.148 --> 00:02:40.747
+Und Balance-Änderungen sind immer eine Zahl in config.js — Tuning wird zum Drehen an Stellschrauben.
+
+27
+00:02:42.000 --> 00:02:45.151
+3D im Browser ist zugänglicher als sein Ruf.
+
+28
+00:02:45.151 --> 00:02:54.891
+Szene. Kamera. Licht — das Dreigestirn von three.js. das als Datei im Spiel-Ordner liegt. Version 0.160. damit läuft alles auch offline.
+
+29
+00:02:54.891 --> 00:03:00.334
+Low-Poly-Stil hält Dateien klein und sieht im Neon-Look absichtlich gut aus.
+
+30
+00:03:00.334 --> 00:03:08.499
+Entscheidend ist das Frame-Budget: Sechzig Bilder pro Sekunde mit einfachen Objekten schlagen Ruckeln mit Details.
+
+31
+00:03:08.499 --> 00:03:11.650
+Denn ein Spiel. das laggt. wird geschlossen.
+
+32
+00:03:12.867 --> 00:03:17.325
+Open World im Browser heißt: Weite aus Zonen und Zufall.
+
+33
+00:03:17.325 --> 00:03:26.004
+Die Frontier-Spiele machen es vor — die Welt ist in Zonen mit eigenem Thema geteilt. Eiswüste. Canyon. Ozean.
+
+34
+00:03:26.004 --> 00:03:34.443
+Pro Zone würfelt die Simulation Gegner. Beute und Gefahren aus Tabellen. die Grenzen verschmelzen nahtlos.
+
+35
+00:03:34.443 --> 00:03:39.937
+Der Spieler erlebt eine große Welt. im Code steht ein Zonen-Wechsler.
+
+36
+00:03:39.937 --> 00:03:44.077
+Genau so baust du in Übung drei deine Mini-Frontier.
+
+37
+00:03:47.533 --> 00:03:51.487
+Der stärkste Architektur-Trick: Simulation sauber trennen.
+
+38
+00:03:51.487 --> 00:04:00.961
+Die Spiellogik in sim.js kennt den Bildschirm nicht — sie nimmt Zustände entgegen und gibt Zustände zurück. und läuft deshalb auch in Node.
+
+39
+00:04:00.961 --> 00:04:06.277
+Die Grafik wohnt allein in view.js. die Verdrahtung in main.js. kurz gehalten.
+
+40
+00:04:06.277 --> 00:04:17.523
+Der Gewinn: Die KI kann Logik-Tests gegen die Simulation fahren. und Fehler landen im Test-Log mit Zeilennummer statt als schwer reproduzierbares Verhalten im Spiel.
+
+41
+00:04:18.733 --> 00:04:20.211
+Dazu drei Test-Ebenen.
+
+42
+00:04:20.211 --> 00:04:24.106
+Erstens der Sim-Test: Logik in Node. viele Fälle. schnell.
+
+43
+00:04:24.106 --> 00:04:29.882
+Zweitens der Browser-Test: echtes Spielen im Headless-Chrome. mit Steuerungs-Eingaben.
+
+44
+00:04:29.882 --> 00:04:35.927
+Drittens der Online-Test: Seite lädt. Service-Worker stimmt. PWA-Dateien sind vollständig.
+
+45
+00:04:35.927 --> 00:04:41.837
+Physik-Tests laufen mit Toleranzen — der Ball darf variieren. aber nicht durch die Wand.
+
+46
+00:04:41.837 --> 00:04:44.993
+Diese Tests sind das Ziel. das du der KI setzt.
+
+47
+00:04:46.200 --> 00:04:50.669
+Das PWA-Skelett macht aus der HTML-Datei eine installierbare App.
+
+48
+00:04:50.669 --> 00:05:01.671
+Manifest mit Namen und Farben. Service-Worker. der alles vorhält. Icons in 192 und 512 Pixel — erzeugt automatisch per Headless-Chrome. nicht von Hand geklickt.
+
+49
+00:05:01.671 --> 00:05:07.103
+Danach läuft das Spiel im Flugzeugmodus. ganz ohne Konto. Server oder Tracking.
+
+50
+00:05:07.103 --> 00:05:09.715
+Highscores liegen im lokalen Speicher.
+
+51
+00:05:09.715 --> 00:05:16.110
+Diese Enthaltsamkeit ist kein Verzicht. sie ist der Grund. warum die Sammlung wartbar bleibt.
+
+52
+00:05:17.333 --> 00:05:18.430
+Dann kommt Juice.
+
+53
+00:05:18.430 --> 00:05:29.466
+Der Unterschied zwischen funktionierendem Code und einem Spiel. das Spaß macht. liegt in Sound und Effekten: Jingles. Treffer-Töne. Screen-Shake. Funken beim Verschmelzen.
+
+54
+00:05:29.466 --> 00:05:35.597
+Die Sammlung nutzt einen geteilten Audio-Kern. jedes Spiel bringt nur seine eigenen Klänge mit.
+
+55
+00:05:35.597 --> 00:05:40.953
+Und wichtig: Feel entsteht nicht im ersten Prompt. sondern in Playtest-Iterationen.
+
+56
+00:05:40.953 --> 00:05:44.373
+Spielen. Feedback geben. Zahl ändern. wieder spielen.
+
+57
+00:05:45.600 --> 00:05:47.140
+Steuerung ist Design.
+
+58
+00:05:47.140 --> 00:06:00.484
+Jedes Spiel dokumentiert sie als Tabelle: Handy mit ziehen. wischen und zweitem Finger. Tastatur mit WASD und Leertaste. Maus mit Klick und Rad. Gamepad mit Stick und Schultertasten.
+
+59
+00:06:00.484 --> 00:06:07.669
+Diese Tabelle ist zugleich der Prompt-Baustein: Die KI bekommt den Auftrag. jede Zeile umzusetzen.
+
+60
+00:06:07.669 --> 00:06:13.534
+Dazu eine automatische Ziel-Wahl. damit Einsteiger ohne Einarbeitung losspielen.
+
+61
+00:06:13.534 --> 00:06:17.640
+Wer Steuerung zuerst festlegt. baut keine halben Spiele.
+
+62
+00:06:18.867 --> 00:06:21.487
+Der KI-Workflow beginnt vor dem Prompt.
+
+63
+00:06:21.487 --> 00:06:26.057
+Erst der Blick in den eigenen Spiel-Hub: Welche Genre-Lücke gibt es?
+
+64
+00:06:26.057 --> 00:06:30.559
+Dann Recherche. welche beliebten Handy-Games diese Mechanik tragen.
+
+65
+00:06:30.559 --> 00:06:36.943
+Der Prompt selbst ist strukturiert: Regelwerk. Steuerungstabelle. Stellwerte. Test-Erwartungen.
+
+66
+00:06:36.943 --> 00:06:45.007
+Danach iterierst du mit Feedback aus echten Runden — Ball klebt am Schläger ist ein besserer Auftrag als mach es besser.
+
+67
+00:06:46.267 --> 00:06:47.495
+Die Leitplanken.
+
+68
+00:06:47.495 --> 00:06:50.874
+Beim Nachbauen gilt: Mechanik ja. Skin nein.
+
+69
+00:06:50.874 --> 00:06:59.014
+Keine Original-Grafiken. keine Markennamen. keine Assets — eigener Neon-Look. eigene Sounds. eigene Titel.
+
+70
+00:06:59.014 --> 00:07:09.611
+Dazu das Performance-Budget für alte Handys und die ehrlichste Regel: KI-Antworten über Games sind erst Code. wenn die Tests sie beweisen.
+
+71
+00:07:09.611 --> 00:07:13.067
+Playtests vor echten Menschen zählen doppelt.
+
+72
+00:07:14.333 --> 00:07:26.224
+Der Loop. der die Sammlung wachsen lässt. ist klein: Bauen. zwei Minuten selbst spielen. das auffälligste Problem als konkreten Auftrag notieren. eine config-Zahl ändern. neu bauen.
+
+73
+00:07:26.224 --> 00:07:29.837
+Kein Feature-Stau. kein Sprint — ein Problem pro Runde.
+
+74
+00:07:29.837 --> 00:07:36.143
+So wachsen aus einem Ordner Dutzende Spiele. jedes mit eigenem Charakter. alle im selben Gerüst.
+
+75
+00:07:36.143 --> 00:07:43.763
+Und weil jede Änderung nur eine Zahl ist. kannst du jederzeit einen Monat später weitermachen. ohne dich einzulesen.
+
+76
+00:07:45.000 --> 00:07:46.893
+Die Checkliste zum Schluss.
+
+77
+00:07:46.893 --> 00:07:52.291
+Das Skelett ist kopiert. der Kit unberührt. alle Stellwerte liegen in config.
+
+78
+00:07:52.291 --> 00:07:59.653
+Die Simulation kennt kein DOM. die Logik-Tests laufen in Node. Flaky-Physik wird mit Toleranzen getestet.
+
+79
+00:07:59.653 --> 00:08:06.734
+Touch kommt zuerst. mit 44 Pixeln und voller Steuerungstabelle für Handy. Tastatur. Maus und Gamepad.
+
+80
+00:08:06.734 --> 00:08:10.800
+Die PWA läuft komplett offline. der Highscore liegt lokal.
+
+81
+00:08:10.800 --> 00:08:17.250
+Und Mechanik ja. Skin nein — der Build gilt erst nach bestandenen Tests und echtem Playtest.
